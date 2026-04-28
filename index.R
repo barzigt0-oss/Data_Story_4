@@ -3,7 +3,7 @@ library(ggplot2)
 library(readr)
 library(shiny)
 library(lubridate)
-setwd("/Users/georgebarzizza/Desktop/repos/data_story_4")
+
 # Data prep
 electric <- read.csv("electric.csv")
 gas <- read.csv("gas.csv")
